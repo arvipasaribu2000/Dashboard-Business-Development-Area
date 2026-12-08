@@ -8,10 +8,8 @@ Upload Excel 1–3 bulan di setiap tahap, temukan yang masuk **zona merah**, lal
 
 | File / folder | Fungsi |
 |---|---|
-| `index.html` | Halaman utama |
-| `css/style.css` | Tampilan (tema HUD) |
-| `js/app.js` | Logika aplikasi: upload, analisis 3 bulan, drill-down, export |
-| `vendor/` | Library offline: Chart.js, SheetJS (Excel), jsPDF + AutoTable (PDF) |
+| `index.html` | **Seluruh aplikasi** (tampilan + logika) dalam satu file. File ini saja sudah cukup untuk jalan. |
+| `vendor/` | Library offline: Chart.js, SheetJS (Excel), jsPDF + AutoTable (PDF). Bila folder ini tidak ter-upload, aplikasi otomatis mengambilnya dari internet (CDN). |
 | `manifest.webmanifest`, `sw.js`, `icons/` | Supaya bisa di-install di HP/laptop dan jalan offline |
 | `.nojekyll` | Supaya GitHub Pages menyajikan file apa adanya |
 
@@ -25,6 +23,10 @@ Upload Excel 1–3 bulan di setiap tahap, temukan yang masuk **zona merah**, lal
 5. Tunggu 1–2 menit. Alamatnya akan muncul di halaman itu, contoh:
    `https://username-anda.github.io/bd-area/`
 
+> **Penting:** folder `vendor/` dan `icons/` harus ikut ter-upload sebagai folder. Upload lewat **komputer (Chrome/Edge)** dengan
+> menyeret semua isi folder sekaligus. Kalau upload dari HP dan folder tidak bisa ikut, cukup upload `index.html`
+> (dan `manifest.webmanifest`, `sw.js`) — aplikasi tetap tampil benar, library diambil dari internet.
+>
 > File `.nojekyll` diawali titik sehingga bisa tersembunyi di komputer. Kalau tidak ikut ter-upload, aplikasi tetap jalan; file itu hanya pengaman.
 
 ## Install di HP
@@ -56,4 +58,4 @@ perangkat yang dipakai. Jangan meng-commit file Excel ke repo.
 
 ## Memperbarui aplikasi
 Upload ulang file yang berubah ke repo yang sama. Bila ingin semua perangkat langsung memuat versi baru,
-ubah baris `const CACHE = 'bd-area-v1';` di `sw.js` menjadi `v2`, `v3`, dst.
+ubah baris `const CACHE = 'bd-area-v2';` di `sw.js` menjadi `v3`, `v4`, dst.
