@@ -1,0 +1,17 @@
+{
+  "name": "Business Development Area — Arpin Hamonangan Pasaribu",
+  "short_name": "BD Area",
+  "description": "Audit pengerucutan BD: Area Manager → Outlet → Fitness/Sales Manager → PT & MC",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020b18",
+  "theme_color": "#020b18",
+  "lang": "id",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Business Development Area — Arpin Hamonangan Pasaribu</title>
+  <meta name="description" content="Audit pengerucutan Business Development: Area Manager → Outlet → Fitness/Sales Manager → PT & MC.">
+  <meta name="theme-color" content="#020b18">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BD Area">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Exo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ============ HEADER / TITLE BANNER ============ -->
+  <header class="top">
+    <div class="top-side top-left">
+      <div class="emblem" aria-hidden="true">
+        <svg viewBox="0 0 220 150" fill="none">
+          <defs>
+            <linearGradient id="eBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#0284C7"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient>
+            <linearGradient id="eGold" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F59E0B"/><stop offset=".55" stop-color="#FBBF24"/><stop offset="1" stop-color="#FDE047"/></linearGradient>
+          </defs>
+          <path d="M42 95C30 70 48 25 102 22C145 20 175 50 170 88" stroke="#0284C7" stroke-width="5" stroke-linecap="round"/>
+          <rect x="64" y="66" width="12" height="32" rx="1.5" fill="url(#eBar)"/>
+          <rect x="80" y="54" width="13" height="44" rx="1.5" fill="url(#eBar)"/>
+          <rect x="97" y="42" width="14" height="56" rx="1.5" fill="url(#eBar)"/>
+          <rect x="115" y="28" width="15" height="70" rx="1.5" fill="url(#eBar)"/>
+          <path d="M35 88C68 106 135 106 178 72C186 65 182 54 172 52" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M52 84C92 72 132 52 162 24L153 20L178 13L175 37L167 31C136 60 95 76 52 84Z" fill="url(#eGold)"/>
+          <text x="110" y="128" text-anchor="middle" fill="#60A5FA" font-family="Orbitron, sans-serif" font-weight="800" font-size="20" letter-spacing="1.5">BUSINESS</text>
+          <text x="110" y="144" text-anchor="middle" fill="#38BDF8" font-family="Orbitron, sans-serif" font-weight="700" font-size="10" letter-spacing="2.5">DEVELOPMENT</text>
+        </svg>
+      </div>
+      <div class="clock">
+        <span id="clockDate">—</span>
+        <b id="clockTime">--:--</b>
+      </div>
+    </div>
+
+    <div class="banner">
+      <svg class="banner-shape" viewBox="0 0 900 110" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="bnFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3a5e"/><stop offset="1" stop-color="#041a30"/></linearGradient>
+          <linearGradient id="bnStroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".2"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0ea5e9" stop-opacity=".2"/></linearGradient>
+        </defs>
+        <path d="M2 2 H898 L846 92 H54 Z" fill="url(#bnFill)" stroke="url(#bnStroke)" stroke-width="2.5"/>
+        <path d="M30 12 H870 L828 82 H72 Z" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-width="1"/>
+        <path d="M360 92 H540 L528 106 H372 Z" fill="#22d3ee" fill-opacity=".85"/>
+        <path d="M54 92 L40 108 H330" stroke="#38bdf8" stroke-opacity=".6" stroke-width="1.5" fill="none"/>
+        <path d="M846 92 L860 108 H570" stroke="#38bdf8" stroke-opacity=".6" stroke-width="1.5" fill="none"/>
+      </svg>
+      <div class="banner-text">
+        <h1>BUSINESS DEVELOPMENT AREA</h1>
+        <p>Arpin Hamonangan Pasaribu</p>
+      </div>
+    </div>
+
+    <div class="top-side top-right">
+      <button class="hbtn" id="btnTemplate" type="button" title="Unduh format template Excel untuk tahap ini">
+        <svg viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg><span>Template</span>
+      </button>
+      <button class="hbtn green" id="btnXlsx" type="button">
+        <svg viewBox="0 0 24 24"><path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.6l5.4 5.4V19a2 2 0 01-2 2z"/></svg><span>Excel</span>
+      </button>
+      <button class="hbtn red" id="btnPdf" type="button">
+        <svg viewBox="0 0 24 24"><path d="M7 21h10a2 2 0 002-2V9.4L13.6 4H7a2 2 0 00-2 2v13a2 2 0 002 2z"/></svg><span>PDF</span>
+      </button>
+      <button class="hbtn" id="btnInstall" type="button" hidden>
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg><span>Install</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ JEJAK PENGERUCUTAN ============ -->
+  <nav class="trail" aria-label="Jejak pengerucutan">
+    <div class="trail-items" id="trail"></div>
+    <label class="toggle"><input type="checkbox" id="redOnly"><span class="tg"></span><span>Fokus Zona Merah</span></label>
+  </nav>
+
+  <!-- ============ DASHBOARD GRID ============ -->
+  <main class="grid">
+    <!-- LEFT -->
+    <section class="col col-left">
+      <article class="hud">
+        <i class="k tr"></i><i class="k bl"></i>
+        <h2 class="hud-h">Alur Audit 6 Level</h2>
+        <div id="flowList" class="flow"></div>
+        <button class="sum-btn" id="btnSummary" type="button">
+          <span class="sum-ico"><svg viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></span>
+          <span><b>Full Funnel Root-Cause</b><small>Peta end-to-end Area → PT/MC</small></span>
+          <span class="arr">→</span>
+        </button>
+      </article>
+
+      <article class="hud">
+        <i class="k tr"></i><i class="k bl"></i>
+        <h2 class="hud-h">Komposisi Status <span class="stripes"></span></h2>
+        <div class="donut-wrap">
+          <div class="donut"><canvas id="donutChart"></canvas><div class="donut-c"><b id="donutNum">0</b><small>entitas</small></div></div>
+          <ul class="legend" id="donutLegend"></ul>
+        </div>
+      </article>
+
+      <article class="hud">
+        <i class="k tr"></i><i class="k bl"></i>
+        <h2 class="hud-h">Sorotan Zona Merah <span class="stripes"></span></h2>
+        <div class="cloud" id="cloud"></div>
+      </article>
+    </section>
+
+    <!-- CENTER -->
+    <section class="col col-center">
+      <div class="core">
+        <i class="k tl"></i><i class="k tr"></i><i class="k bl"></i><i class="k br"></i>
+        <div class="core-top">
+          <div class="stat-box"><span>Total Target</span><b id="sTarget">0</b></div>
+          <div class="core-step"><small id="stepTag">TAHAP 1 / 6</small><h2 id="viewTitle">Area Manager</h2><p id="viewSub"></p></div>
+          <div class="stat-box"><span id="sActualLbl">Actual Terakhir</span><b id="sActual" class="ok">0</b></div>
+        </div>
+
+        <div class="core-mid">
+          <div class="gauge" title="Pencapaian total terhadap target">
+            <svg viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="54" class="g-out"/>
+              <circle cx="60" cy="60" r="44" class="g-track"/>
+              <circle cx="60" cy="60" r="44" class="g-val" id="gaugeArc" stroke-dasharray="0 276.5"/>
+              <circle cx="60" cy="60" r="34" class="g-in"/>
+            </svg>
+            <div class="gauge-c"><b id="gaugeNum">0%</b><small>ACHV</small></div>
+          </div>
+
+          <div class="radar" id="radar" aria-label="Peta radar entitas">
+            <div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div><div class="radar-ring r4"></div>
+            <div class="radar-x"></div><div class="radar-y"></div>
+            <div class="sweep"></div>
+            <div class="blips" id="blips"></div>
+            <span class="radar-lbl l100">100%</span><span class="radar-lbl l80">80%</span>
+          </div>
+
+          <div class="mom" title="Rata-rata perubahan bulan terakhir vs sebelumnya">
+            <span>Rata-rata MoM</span>
+            <b id="sMom">—</b>
+            <small id="sMomNote"></small>
+          </div>
+        </div>
+
+        <div class="pedestals">
+          <div class="ped"><b id="pTotal">0</b><span>Total Entitas</span></div>
+          <div class="ped red"><b id="pRed">0</b><span>Zona Merah</span></div>
+          <div class="ped amber"><b id="pWarn">0</b><span>Waspada</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT -->
+    <section class="col col-right">
+      <article class="hud">
+        <i class="k tr"></i><i class="k bl"></i>
+        <h2 class="hud-h">Funnel Pengerucutan</h2>
+        <div id="funnel" class="funnel"></div>
+      </article>
+
+      <article class="hud">
+        <i class="k tr"></i><i class="k bl"></i>
+        <h2 class="hud-h">Tren Bulanan <span class="stripes"></span></h2>
+        <div class="trend-cards">
+          <div class="tc green"><span id="tcPrevL">Bulan sebelumnya</span><b id="tcPrev">—</b></div>
+          <div class="tc"><span id="tcLastL">Bulan terakhir</span><b id="tcLast">—</b></div>
+        </div>
+        <div class="trend-chart"><canvas id="trendChart"></canvas></div>
+      </article>
+
+      <article class="hud">
+        <i class="k tr"></i><i class="k bl"></i>
+        <h2 class="hud-h">Peta Performa <span class="stripes"></span></h2>
+        <div class="bubbles"><svg id="bubbleSvg" role="img" aria-label="Bubble performa entitas"></svg><ul class="bub-legend" id="bubLegend"></ul></div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ============ WORKSPACE (UPLOAD + TABEL / RINGKASAN) ============ -->
+  <section class="work" id="work"></section>
+
+  <footer class="foot">
+    BD Intelligence Root-Cause Audit • <b>Arpin Hamonangan Pasaribu</b> • Area Manager → Outlet Manager → Fitness/Sales Manager → PT &amp; MC
+    <small>Data Excel yang Anda upload hanya tersimpan di browser perangkat ini.</small>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="dropOverlay" class="drop-ov" hidden><div>Lepaskan file Excel di sini</div></div>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
