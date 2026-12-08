@@ -1,9 +1,9 @@
 /* Service worker — Business Development Area (offline-ready) */
-const CACHE = 'bd-area-v2';
+const CACHE = 'bd-area-v3';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
-  './vendor/chart.umd.min.js', './vendor/xlsx.full.min.js', './vendor/jspdf.umd.min.js', './vendor/jspdf.plugin.autotable.min.js',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'
+  './chart.umd.min.js', './xlsx.full.min.js', './jspdf.umd.min.js', './jspdf.plugin.autotable.min.js',
+  './icon-192.png', './icon-512.png', './apple-touch-icon.png'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(ASSETS.map(a => c.add(a)))).then(() => self.skipWaiting()));
